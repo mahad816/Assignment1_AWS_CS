@@ -227,6 +227,16 @@ sample-data/
 # AWS-Specific
 # ==================================================================
 
+# AWS CLI installer
+AWSCLIV2.pkg
+
+# SSH key files
+*.pem
+unievent-key*
+
+# Temporary bucket policy files
+bucket-policy.json
+
 # Terraform state (if using Terraform)
 *.tfstate
 *.tfstate.*
