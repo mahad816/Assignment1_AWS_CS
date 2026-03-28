@@ -1,5 +1,10 @@
 # Assignment 1: AWS Cloud Computing
 
+## 🌐 **LIVE APPLICATION**
+**🚀 Access the deployed app:** **[http://3.87.46.15:8000](http://3.87.46.15:8000)**
+
+---
+
 **Course:** CE 308/408 Cloud Computing  
 **Institution:** Ghulam Ishaq Khan Institute of Engineering Sciences and Technology  
 **Project:** Deployment of a Scalable University Event Management System on AWS  
