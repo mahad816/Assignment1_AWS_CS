@@ -1,0 +1,45 @@
+UniEvent-AWS-Assignment/
+│
+├── README.md                              # Project overview and navigation guide
+│
+├── FOLDER_STRUCTURE.txt                   # This file - visual folder tree
+│
+├── docs/                                  # Comprehensive documentation
+│   ├── assignment-summary.md              # Clean restatement of requirements
+│   ├── architecture-decision-records.md   # ADRs with justifications
+│   ├── api-evaluation.md                  # Public API comparison template
+│   ├── threat-model.md                    # Security analysis and mitigations
+│   ├── deployment-steps.md                # Step-by-step AWS deployment guide
+│   └── final-report.md                    # Complete submission report skeleton
+│
+├── diagrams/                              # Architecture visualizations
+│   └── architecture-diagram.md            # Text description for diagram creation
+│
+├── app/                                   # Flask web application
+│   ├── main.py                            # Application entry point with routes
+│   ├── requirements.txt                   # Python dependencies
+│   │
+│   ├── templates/                         # HTML templates
+│   │   └── index.html                     # Main event display page
+│   │
+│   ├── static/                            # Static assets
+│   │   └── style.css                      # Application styling
+│   │
+│   └── services/                          # Business logic modules
+│       ├── config.py                      # SSM Parameter Store integration
+│       ├── fetch_events.py                # External API fetching service
+│       └── s3_storage.py                  # S3 upload/download operations
+│
+├── infrastructure/                        # AWS architecture documentation
+│   ├── aws-architecture.md                # Overall architecture overview
+│   ├── network-design.md                  # VPC, subnets, routing, security groups
+│   ├── iam-design.md                      # Roles, policies, least privilege
+│   ├── ec2-design.md                      # Instance configuration and resilience
+│   ├── s3-design.md                       # Bucket design and access control
+│   └── elb-design.md                      # Load balancer and health checks
+│
+└── checklists/                            # Quality assurance
+    ├── submission-checklist.md            # Pre-submission verification
+    └── grading-checklist.md               # Self-assessment against rubric
+
+Total: 22 files created
